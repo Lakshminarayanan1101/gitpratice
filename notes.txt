@@ -1,0 +1,4 @@
+
+- Learned how to initialize a Git repository using git init.
+- Learned how to stage files using git add.
+- Learned how to save changes using git commit.
